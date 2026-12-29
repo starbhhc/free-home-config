@@ -1,1 +1,10 @@
-{"lines": {"us": {"uuid": "1dc56729-cf56-4a7e-aaad-0083e267d95c", "path": "/ws-us", "ur_host": "06hbejqll843v25ucartv4kko05los4kva52h790gj6sl8nloirf8kbg14.by-us-fmt-5-edge-1.bringyour.com", "ur_port": 7173}}}
+{
+  "lines": {
+    "us": {
+      "uuid": "1dc56729-cf56-4a7e-aaad-0083e267d95c",
+      "path": "/ws-us",
+      "ur_host": "06hbvq9rgcv34bgjbsi5ls2non583lfm30fvqpgt1ohk4d0cbjca6pla5o.by-us-fmt-5-edge-0.bringyour.com",
+      "ur_port": 7143
+    }
+  }
+}
